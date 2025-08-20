@@ -1,1 +1,1 @@
-export async function GET() { return Response.json({hi:1}) }
+# Auth guard fix
