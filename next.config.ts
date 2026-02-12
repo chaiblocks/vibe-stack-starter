@@ -1,1 +1,1 @@
-const withMDX = require('@next/mdx')(); export default withMDX({});
+# Optimization config
